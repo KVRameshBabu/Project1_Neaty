@@ -86,7 +86,7 @@ body {
   width: 190px;
   display: flex;
   align-items: center;
-  height: 100px;
+  height: 80px;
   margin-left: 100px;
 }
 
@@ -333,7 +333,8 @@ body {
   background-color: #006599;
   padding: 30px 50px;
   border: none;
-  width: 30%;
+  /* width: 30%; */
+  width: 200px;
   margin-top: 20px;
 }
 
@@ -371,7 +372,7 @@ body {
     background-color: #006599;
     color: white;
     position: static;
-    height: 90vh;
+    height: 50vh;
     margin: 0;
     width: 100%;
     animation-name: navv;
@@ -407,7 +408,7 @@ body {
     margin: auto;
     height: 150px;
     width: 170px;
-    margin-top: 35vh;
+    margin-top: 15vh;
   }
 
   .neaty {
